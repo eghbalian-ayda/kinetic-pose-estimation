@@ -1,0 +1,50 @@
+{
+  "criteria": [
+    "active_torque_angle_scaling_function",
+    "active_torque_angular_velocity_scaling_function",
+    "dimensionless_acceleration",
+    "dimensionless_active_torque",
+    "dimensionless_ground_reaction",
+    "dimensionless_ideal_torque",
+    "dimensionless_instantaneous_power",
+    "dimensionless_marker",
+    "dimensionless_passive_torque",
+    "dimensionless_seat_reaction",
+    "dimensionless_speed",
+    "normalized_active_torque",
+    "seat",
+    "touch"
+  ],
+  "crit_mean": {
+    "active_torque_angle_scaling_function": 0.8458223342895508,
+    "active_torque_angular_velocity_scaling_function": 0.9779435396194458,
+    "dimensionless_acceleration": 2.447371298330836e-05,
+    "dimensionless_active_torque": 0.00035615800879895687,
+    "dimensionless_ground_reaction": 0.06356845796108246,
+    "dimensionless_ideal_torque": 0.00038149257306940854,
+    "dimensionless_instantaneous_power": -4.815683496417478e-05,
+    "dimensionless_marker": 0.12905266880989075,
+    "dimensionless_passive_torque": 0.002397192409262061,
+    "dimensionless_seat_reaction": 0.05938275158405304,
+    "dimensionless_speed": 0.003429667092859745,
+    "normalized_active_torque": 0.04340551421046257,
+    "seat": 0.0,
+    "touch": 0.0
+  },
+  "crit_std": {
+    "active_torque_angle_scaling_function": 0.1748811900615692,
+    "active_torque_angular_velocity_scaling_function": 0.262870728969574,
+    "dimensionless_acceleration": 4.3175530433654785,
+    "dimensionless_active_torque": 0.01579667441546917,
+    "dimensionless_ground_reaction": 0.1936357170343399,
+    "dimensionless_ideal_torque": 0.01585886813700199,
+    "dimensionless_instantaneous_power": 0.017132004722952843,
+    "dimensionless_marker": 0.46573880314826965,
+    "dimensionless_passive_torque": 0.12546327710151672,
+    "dimensionless_seat_reaction": 0.20436859130859375,
+    "dimensionless_speed": 0.6934974193572998,
+    "normalized_active_torque": 0.16346339881420135,
+    "seat": 1.0,
+    "touch": 1.0
+  }
+}

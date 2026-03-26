@@ -1,0 +1,141 @@
+Device: cuda
+
+Loading GT 3D keypoints …
+  Loaded 209 clips.
+
+BioDataset ready: 209 clips, 520340 windows, 14 criteria
+
+Criteria (14):
+  active_torque_angle_scaling_function  →  dim 68
+  active_torque_angular_velocity_scaling_function  →  dim 68
+  dimensionless_acceleration  →  dim 34
+  dimensionless_active_torque  →  dim 34
+  dimensionless_ground_reaction  →  dim 12
+  dimensionless_ideal_torque  →  dim 34
+  dimensionless_instantaneous_power  →  dim 34
+  dimensionless_marker  →  dim 60
+  dimensionless_passive_torque  →  dim 34
+  dimensionless_seat_reaction  →  dim 1
+  dimensionless_speed  →  dim 40
+  normalized_active_torque  →  dim 68
+  seat  →  dim 1
+  touch  →  dim 2
+
+Split:
+  Train subjects : ['S1', 'S5', 'S6', 'S7', 'S8']
+  Test  subjects : ['S9', 'S11']
+  Train windows  : 347435
+  Val   windows  : 38603
+  Test  windows  : 134302
+
+Training for 50 epochs …
+
+  Ep   1/50  train=0.4758  val=0.4013 *
+  Ep   2/50  train=0.3885  val=0.3604 *
+  Ep   3/50  train=0.3598  val=0.3402 *
+  Ep   4/50  train=0.3430  val=0.3330 *
+  Ep   5/50  train=0.3309  val=0.3189 *
+  Ep   6/50  train=0.3216  val=0.3108 *
+  Ep   7/50  train=0.3153  val=0.3025 *
+  Ep   8/50  train=0.3094  val=0.3006 *
+  Ep   9/50  train=0.3054  val=0.3041
+  Ep  10/50  train=0.3012  val=0.2963 *
+  Ep  11/50  train=0.2979  val=0.2963
+  Ep  12/50  train=0.2947  val=0.2895 *
+  Ep  13/50  train=0.2921  val=0.2900
+  Ep  14/50  train=0.2900  val=nan
+  Ep  15/50  train=0.2880  val=0.2897
+  Ep  16/50  train=0.2865  val=0.3034
+  Ep  17/50  train=0.2851  val=0.2878 *
+  Ep  18/50  train=0.2836  val=nan
+  Ep  19/50  train=0.2822  val=0.2812 *
+  Ep  20/50  train=0.2811  val=0.2894
+  Ep  21/50  train=0.2800  val=nan
+  Ep  22/50  train=0.2793  val=0.2838
+  Ep  23/50  train=0.2784  val=0.2844
+  Ep  24/50  train=0.2776  val=0.2866
+  Ep  25/50  train=0.2769  val=0.2786 *
+  Ep  26/50  train=0.2761  val=0.2745 *
+  Ep  27/50  train=0.2754  val=0.2754
+  Ep  28/50  train=0.2752  val=0.2773
+  Ep  29/50  train=0.2745  val=0.2778
+  Ep  30/50  train=0.2742  val=0.2839
+  Ep  31/50  train=0.2735  val=0.2825
+  Ep  32/50  train=0.2730  val=0.2790
+  Ep  33/50  train=0.2582  val=0.2631 *
+  Ep  34/50  train=0.2568  val=0.2628 *
+  Ep  35/50  train=0.2560  val=0.2649
+  Ep  36/50  train=0.2555  val=0.2635
+  Ep  37/50  train=0.2552  val=0.2635
+  Ep  38/50  train=0.2549  val=0.2625 *
+  Ep  39/50  train=0.2549  val=0.2594 *
+  Ep  40/50  train=0.2548  val=0.2632
+  Ep  41/50  train=0.2545  val=0.2614
+  Ep  42/50  train=0.2543  val=0.2623
+  Ep  43/50  train=0.2541  val=0.2593 *
+  Ep  44/50  train=0.2540  val=0.2639
+  Ep  45/50  train=0.2538  val=0.2651
+  Ep  46/50  train=0.2538  val=0.2569 *
+  Ep  47/50  train=0.2538  val=0.2583
+  Ep  48/50  train=0.2536  val=0.2631
+  Ep  49/50  train=0.2536  val=0.2626
+  Ep  50/50  train=0.2533  val=0.2649
+
+Best val loss: 0.2569  (checkpoint: checkpoint/bio_gt/bio_gt_best.pth)
+
+========================================================================
+  TEST RESULTS  (S9 + S11)
+========================================================================
+
+  Overall test loss: 1.7929
+
+  active_torque_angle_scaling_function                     nMSE=0.344090  MAE(orig)=0.066443
+  active_torque_angular_velocity_scaling_function          nMSE=0.858494  MAE(orig)=0.165471
+  dimensionless_acceleration                               nMSE=0.802984  MAE(orig)=1.745991
+  dimensionless_active_torque                              nMSE=6.004511  MAE(orig)=0.005803
+  dimensionless_ground_reaction                            nMSE=0.572173  MAE(orig)=0.047803
+  dimensionless_ideal_torque                               nMSE=0.634737  MAE(orig)=0.004874
+  dimensionless_instantaneous_power                        nMSE=5.576691  MAE(orig)=0.003453
+  dimensionless_marker                                     nMSE=0.630756  MAE(orig)=0.220849
+  dimensionless_passive_torque                             nMSE=1.766029  MAE(orig)=0.005354
+  dimensionless_seat_reaction                              nMSE=0.418113  MAE(orig)=0.037907
+  dimensionless_speed                                      nMSE=0.785377  MAE(orig)=0.294906
+  normalized_active_torque                                 nMSE=4.582392  MAE(orig)=0.057301
+  seat                                                     nMSE=0.726779  MAE(orig)=17.002327
+  touch                                                    nMSE=1.397299  MAE(orig)=0.383036
+
+========================================================================
+  PER-SUBJECT BREAKDOWN (test subjects)
+========================================================================
+
+  S9  loss=2.6397
+    active_torque_angle_scaling_function                     nMSE=0.359270  MAE(orig)=0.067102
+    active_torque_angular_velocity_scaling_function          nMSE=0.868142  MAE(orig)=0.167498
+    dimensionless_acceleration                               nMSE=0.842222  MAE(orig)=1.804425
+    dimensionless_active_torque                              nMSE=10.119525  MAE(orig)=0.006280
+    dimensionless_ground_reaction                            nMSE=0.567847  MAE(orig)=0.048242
+    dimensionless_ideal_torque                               nMSE=0.572496  MAE(orig)=0.004754
+    dimensionless_instantaneous_power                        nMSE=9.494916  MAE(orig)=0.004429
+    dimensionless_marker                                     nMSE=0.681396  MAE(orig)=0.225697
+    dimensionless_passive_torque                             nMSE=2.959483  MAE(orig)=0.008181
+    dimensionless_seat_reaction                              nMSE=0.462891  MAE(orig)=0.042319
+    dimensionless_speed                                      nMSE=0.788026  MAE(orig)=0.297750
+    normalized_active_torque                                 nMSE=7.317552  MAE(orig)=0.064945
+    seat                                                     nMSE=0.456182  MAE(orig)=13.069406
+    touch                                                    nMSE=1.465823  MAE(orig)=0.402644
+
+  S11  loss=0.5967
+    active_torque_angle_scaling_function                     nMSE=0.322646  MAE(orig)=0.065510
+    active_torque_angular_velocity_scaling_function          nMSE=0.844943  MAE(orig)=0.162613
+    dimensionless_acceleration                               nMSE=0.747559  MAE(orig)=1.663288
+    dimensionless_active_torque                              nMSE=0.191518  MAE(orig)=0.005129
+    dimensionless_ground_reaction                            nMSE=0.578283  MAE(orig)=0.047185
+    dimensionless_ideal_torque                               nMSE=0.722862  MAE(orig)=0.005044
+    dimensionless_instantaneous_power                        nMSE=0.041645  MAE(orig)=0.002073
+    dimensionless_marker                                     nMSE=0.559084  MAE(orig)=0.213973
+    dimensionless_passive_torque                             nMSE=0.080103  MAE(orig)=0.001361
+    dimensionless_seat_reaction                              nMSE=0.354859  MAE(orig)=0.031673
+    dimensionless_speed                                      nMSE=0.781680  MAE(orig)=0.290876
+    normalized_active_torque                                 nMSE=0.718546  MAE(orig)=0.046501
+    seat                                                     nMSE=1.109036  MAE(orig)=22.558263
+    touch                                                    nMSE=1.300456  MAE(orig)=0.355334
